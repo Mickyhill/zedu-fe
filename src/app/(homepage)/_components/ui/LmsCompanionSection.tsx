@@ -44,7 +44,7 @@ export const LmsCompanionSection = ({ audience }: LmsCompanionSectionProps) => (
       >
         Works Alongside Your LMS
       </h2>
-      <p className="max-w-[95%] text-xs text-neutral-600 sm:max-w-[90%] sm:text-base md:max-w-[65%] lg:max-w-[45%] lg:text-lg">
+      <p className="max-w-[95%] text-sm text-neutral-600 sm:max-w-[90%] sm:text-base md:max-w-[65%] lg:max-w-[45%] lg:text-lg">
         Zedu doesn&apos;t replace Canvas, Moodle, Google Classroom or
         Blackboard. Most {audience} keep their LMS for grades and submissions,
         and use Zedu as the communication layer around it.
